@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#F5F5F7" />
+  <link rel="icon" type="image/png" href="./assets/uestc_logo.png" />
+  <title>坡巡智驭 · 电子科技大学 × 四川犍小茉科技 · 交互产品画册</title>
+  <link rel="stylesheet" href="./mobile_keynote.css" />
+</head>
+<body>
+  <!-- 顶部悬浮磨砂玻璃触控导航栏 -->
+  <header class="mob-nav-shell">
+    <div class="mob-nav">
+      <a class="mob-brand" href="#sec-hero" aria-label="返回坡巡智驭开场">
+        <img src="./assets/uestc_logo.png" alt="电子科技大学" class="mob-logo" />
+        <span class="mob-hairline" aria-hidden="true"></span>
+        <span class="mob-brand-text">
+          <strong>坡巡智驭</strong>
+          <small>电子科技大学 × 四川犍小茉科技</small>
+        </span>
+      </a>
+      <div class="mob-nav-actions">
+        <a class="mob-pill-cta" href="#mobSimSection">实时仿真</a>
+        <button id="mobMenuBtn" type="button" class="mob-pill-menu" aria-expanded="false" aria-controls="mobDrawer">
+          <span>目录</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+        </button>
+      </div>
+    </div>
+    <nav id="mobDrawer" class="mob-drawer" aria-label="章节快捷跳转" hidden>
+      <a href="#sec-hero" data-close-drawer>01 开场 · 68° 水平如初</a>
+      <a href="#sec-pains" data-close-drawer>02 三个现场难题</a>
+      <a href="#sec-xray" data-close-drawer>03 湿坡多光谱感知</a>
+      <a href="#sec-slope" data-close-drawer>04 陡坡三档调平</a>
+      <a href="#mobSimSection" data-close-drawer class="is-hot">05 指尖 68° 实时仿真台</a>
+      <a href="#sec-snap" data-close-drawer>06 主索断裂 35 ms 锁止</a>
+      <a href="#sec-vernier" data-close-drawer>07 三相 4.00 mm 错齿标尺</a>
+      <a href="#sec-explode" data-close-drawer>08 420 kg 八大总成拆解</a>
+      <a href="#sec-size" data-close-drawer>09 窄行外廓包络</a>
+      <a href="#mobVideoSection" data-close-drawer>10 双路 1080p 仿真视频</a>
+      <a href="#mobGallerySection" data-close-drawer>11 五张 4K 工程展板</a>
+      <a href="#mobRubricSection" data-close-drawer>12 决赛 100 分对位速览</a>
+      <a href="#sec-end" data-close-drawer>13 整车核心规格</a>
+    </nav>
+  </header>
+
+  <main id="mobKeynoteRoot" class="kn">
+    <!-- 1 开场：整车静帧 + 水平线 -->
+    <section id="sec-hero" class="kn-scene kn-paper" data-scene="hero" data-name="开场" style="--len:220">
+      <div class="kn-stage">
+        <div class="kn-cam">
+          <img id="knHeroImg" src="./assets/keynote/hero.webp" alt="坡巡智驭陡坡重载果园运输机" />
+          <svg class="kn-level" viewBox="0 0 3840 2160" aria-hidden="true">
+            <line class="lv-a" x1="1750" y1="885" x2="2595" y2="885" pathLength="1" />
+            <text x="2625" y="897">0.0°</text>
+          </svg>
+        </div>
+        <div class="kn-copy kn-left" data-show="-1,0.44">
+          <p class="mob-eyebrow">电子科技大学 × 四川犍小茉科技有限公司</p>
+          <h1 class="kn-d kn-chars"><span>坡</span><span>巡</span><span>智</span><span>驭</span></h1>
+          <p class="kn-t">68° 陡坡，果筐水平如初。</p>
+          <div class="kn-act">
+            <a class="kn-btn kn-btn-main" href="#mobSimSection">指尖体验 68° 仿真</a>
+            <a class="kn-btn" href="#mobVideoSection">观看 1080p 动画</a>
+          </div>
+        </div>
+        <div class="kn-copy kn-left" data-show="0.54,2">
+          <h2 class="kn-h">车在 68° 的坡上。<br />果筐，依然是平的。</h2>
+          <p class="kn-p">500 kg 额定满载，果筐倾角压在 0.3° 以内。</p>
+          <div class="kn-links-row">
+            <a class="kn-link" href="#mobSimSection">手动拉到 68° 试一试</a>
+          </div>
+        </div>
+        <div class="kn-scroll-cue" id="knScrollCue" aria-hidden="true">
+          <span>向上轻滑浏览九章画册</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2 三个现场难题 -->
+    <section id="sec-pains" class="kn-scene kn-paper" data-scene="pains" data-name="三个难题" style="--len:210">
+      <div class="kn-stage kn-center">
+        <div class="kn-pains">
+          <p class="kn-t">陡坡果园，只卡在三件事。</p>
+          <p class="kn-d2" data-lit="0.06">湿坡感知弱</p>
+          <p class="kn-d2" data-lit="0.38">陡坡防滑难</p>
+          <p class="kn-d2" data-lit="0.68">重载驻坡险</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 感知：机电透视巡航 -->
+    <section id="sec-xray" class="kn-scene kn-studio" data-scene="xray" data-name="湿坡感知" style="--len:380">
+      <div class="kn-stage">
+        <div class="kn-cam"><img id="knXrayImg" src="./assets/keynote/xray.webp" alt="95.8% 外壳透视内部机电总成" /></div>
+        <div class="kn-scrim" aria-hidden="true"></div>
+        <div class="kn-point" aria-hidden="true"></div>
+        <div class="kn-copy kn-top" data-show="-1,0.14">
+          <h2 class="kn-h">车壳下面，藏着 40 个机电与抱闸总成。</h2>
+          <p class="kn-p">感知、决策、驱动与 24V 失电电磁抱闸，全收在这台 1.8 米长的 47 实体整车里。</p>
+        </div>
+        <div class="kn-copy kn-left kn-mid" data-show="0.2,0.39">
+          <h3 class="kn-h">先看见湿泥，<br />再压上去。</h3>
+          <p class="kn-p">前瞻双目配 8–14 μm 热红外，提前辨认落叶下的暗湿泥斑；四角 77 GHz 毫米波绕过树冠看清障碍（车架结构占位，预留实机联调接口）。</p>
+        </div>
+        <div class="kn-copy kn-left kn-mid" data-show="0.44,0.62">
+          <p class="kn-num"><b data-count="275">275</b><small>TOPS</small></p>
+          <p class="kn-t">装进全密封铝壳。</p>
+          <p class="kn-p">边缘智能决策主机无风扇被动散热，IP67 防泥浆冲洗，以 100 Hz 频率实时修正力矩分配。</p>
+        </div>
+        <div class="kn-copy kn-left kn-mid" data-show="0.67,0.84">
+          <h3 class="kn-h">算法只管开，<br />底线交给中控。</h3>
+          <p class="kn-p">独立安全中控单元盯紧总线心跳；60 ms 内无应答即刻硬切断，执行级不依赖上层决策。</p>
+        </div>
+        <div class="kn-copy kn-left kn-mid" data-show="0.88,2">
+          <p class="kn-num"><b>4.32</b><small>kWh</small></p>
+          <p class="kn-t">72 V 60 Ah 磷酸铁锂，双 3.5 kW 永磁同步。</p>
+          <p class="kn-p">24.45 L 电池包居中低重心布置，配 28:1 行星减速器；≥32° 满电下坡控速 0.22 m/s（≤1.84 kW 斩波热泄放）。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 陡坡防滑：滚动驱动姿态 -->
+    <section id="sec-slope" class="kn-scene kn-paper" data-scene="slope" data-name="陡坡防滑" style="--len:340">
+      <div class="kn-stage">
+        <div class="kn-rig" aria-hidden="true">
+          <div class="rig-ground"></div>
+          <div class="rig-rail"></div>
+          <div class="rig-cable"></div>
+          <img class="rig-crate" src="./assets/keynote/side_crate.webp" alt="" />
+          <img class="rig-body" src="./assets/keynote/side_body.webp" alt="" />
+        </div>
+        <div class="kn-copy kn-left kn-slope">
+          <h2 class="kn-t">坡越来越陡，果筐始终水平。</h2>
+          <p class="kn-num kn-huge"><b id="knSlopeNum">68</b><small class="deg">°</small></p>
+          <div class="kn-gears">
+            <div data-show="0.06,0.34"><p class="kn-t">一档 · 自由电驱</p><p class="kn-p">32° 以下履带自主通行，免锚高效巡航。</p></div>
+            <div data-show="0.39,0.66"><p class="kn-t">二档 · 索履协同</p><p class="kn-p">32°–55° 湿土易滑，伺服绞盘实时分担下滑力。</p></div>
+            <div data-show="0.72,2"><p class="kn-t">三档 · 双索棘轨</p><p class="kn-p">55°–68° 额定 12 kN 双卷筒协同，车底三爪逐齿跟进。</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 核心交互专舱：指尖 0°-68° 实时仿真与断索测试台 (纯前端 60 FPS，零后端) -->
+    <section id="mobSimSection" class="kn-flow mob-sim-section" data-scene="sim" data-name="实时仿真">
+      <div class="kn-wrap">
+        <div class="mob-sec-head">
+          <div>
+            <p class="mob-kicker">纯前端 60 FPS 实时运动学与 MuJoCo 实测工况映射</p>
+            <h2 class="kn-h">手指一滑，把坡拉到 68°。</h2>
+          </div>
+          <span id="simModePill" class="mob-badge mob-badge-rail">三档 · 双索棘轨</span>
+        </div>
+        <p class="kn-p">拖动坡度条，观察车架随坡倾转、果筐始终水平；按下「剪断主索/失电」并点按下方<strong>五重机械保护开关</strong>，亲手对比保护关闭时的翻车/翻筐风险与全部启用后的 0 翻车安全截停。</p>
+
+        <div class="mob-sim-card">
+          <!-- 实时联动动画舞台 -->
+          <div class="mob-sim-stage" id="simStage">
+            <div class="mob-sim-hud-top">
+              <div class="mob-sim-angle-readout">
+                <strong id="simAngleBig">68°</strong>
+                <span id="simSoilLabel">湿软泥坡 · 500 kg 满载</span>
+              </div>
+              <div class="mob-sim-status-tag" id="simStateTag">双索协同稳爬中</div>
+            </div>
+
+            <div class="mob-sim-canvas-wrap">
+              <!-- 水平参考基准线 -->
+              <div class="mob-level-guide" aria-hidden="true">
+                <span>水平参考 0.0°</span>
+              </div>
+              <!-- 真实正交侧视总成实时运动层 -->
+              <div class="mob-rig-live" id="simRigLive">
+                <div class="live-ground"></div>
+                <div class="live-rail" id="simLiveRail"></div>
+                <div class="live-cable" id="simLiveCable">
+                  <span class="cable-seg seg-upper"></span>
+                  <span class="cable-seg seg-lower"></span>
+                </div>
+                <div class="live-pawl-indicator" id="simLivePawl" aria-hidden="true"></div>
+                <img class="live-crate" id="simLiveCrate" src="./assets/keynote/side_crate.webp" alt="自动调平果筐" />
+                <img class="live-body" src="./assets/keynote/side_body.webp" alt="履带底盘与绞盘" />
+              </div>
+              <!-- 72° 超限拒止提示层 -->
+              <div id="simRefuseOverlay" class="mob-refuse-overlay" hidden>
+                <strong>72° 超出安全作业包络 · 入坡拒止</strong>
+                <span>安全中控 150 ms 预演拦截，履带与绞盘拒绝发车（0.00 m/s）</span>
+              </div>
+            </div>
+
+            <!-- 底部实时遥测条 -->
+            <div class="mob-sim-alert" id="simFaultBanner" hidden>
+              <strong>主索断裂 / 失电保护触发！</strong> 五重机械保护 35 ms 落锁，单索断截停中位 4.9 mm（1,500 次蒙特卡洛 0 翻车，最大 53.6 mm），稳态沉降 &lt; 0.50 mm（Sf_min = 5.84 倍）
+            </div>
+          </div>
+
+          <!-- 触控操作区 -->
+          <div class="mob-sim-controls">
+            <div class="mob-slider-block">
+              <div class="mob-slider-head">
+                <label for="simSlopeSlider">坡面纵坡角度</label>
+                <strong id="simSlopeVal">68.0°</strong>
+              </div>
+              <input id="simSlopeSlider" type="range" min="0" max="68" step="1" value="68" aria-label="调节坡度 0 到 68 度" />
+              <div class="mob-preset-row">
+                <button type="button" class="mob-chip" data-sim-slope="15">15° 免锚</button>
+                <button type="button" class="mob-chip" data-sim-slope="38">38° 索履</button>
+                <button type="button" class="mob-chip" data-sim-slope="50">50° 对照</button>
+                <button type="button" class="mob-chip active" data-sim-slope="68">68° 极限</button>
+                <button type="button" class="mob-chip mob-chip-warn" data-sim-slope="72">72° 拒止</button>
+              </div>
+            </div>
+
+            <div class="mob-toggle-row">
+              <div class="mob-seg" role="group" aria-label="载荷选择">
+                <button type="button" class="mob-seg-btn" data-sim-load="250">半载 250 kg</button>
+                <button type="button" class="mob-seg-btn active" data-sim-load="500">满载 500 kg</button>
+              </div>
+              <div class="mob-seg" role="group" aria-label="路面选择">
+                <button type="button" class="mob-seg-btn" data-sim-soil="dry">干硬土</button>
+                <button type="button" class="mob-seg-btn active" data-sim-soil="wet">湿软泥坡</button>
+              </div>
+              <button type="button" id="simSnapBtn" class="mob-snap-btn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                <span id="simSnapBtnLabel">剪断主索 / 失电（验证五重保护）</span>
+              </button>
+            </div>
+
+            <!-- V4.1 五重断索/失电机械保护交互开关 -->
+            <div class="mob-prot-wrap">
+              <div class="mob-prot-head">
+                <span>五重断索/失电机械保护开关（点按可关闭复现失稳）</span>
+                <strong id="mobProtCount">5/5 启用</strong>
+              </div>
+              <div id="mobProtBar" class="mob-prot-bar">
+                <button type="button" class="mob-prot-chip active" data-prot="drum_brake" aria-pressed="true">① 绞盘 24V 抱闸</button>
+                <button type="button" class="mob-prot-chip active" data-prot="captive_rail" aria-pressed="true">② 防掀脱 T 槽轨</button>
+                <button type="button" class="mob-prot-chip active" data-prot="pawl_stop" aria-pressed="true">③ 棘爪硬止挡</button>
+                <button type="button" class="mob-prot-chip active" data-prot="bed_brake" aria-pressed="true">④ 调平 24V 抱闸</button>
+                <button type="button" class="mob-prot-chip active" data-prot="pawl_upgrade" aria-pressed="true">⑤ 三相双耳+35mm缓冲</button>
+              </div>
+            </div>
+
+            <!-- 本方案 vs 传统基线实时数据卡 -->
+            <div class="mob-kpi-grid">
+              <div class="mob-kpi-card">
+                <span class="kpi-lbl">履带滑转率</span>
+                <strong class="kpi-val kpi-ok" id="kpiSimSlip">1.03%</strong>
+                <span class="kpi-cmp" id="kpiBaseSlip">同硬件定比 PID：6.52%</span>
+              </div>
+              <div class="mob-kpi-card">
+                <span class="kpi-lbl">果筐残余倾角</span>
+                <strong class="kpi-val kpi-ok" id="kpiSimTilt">0.29°</strong>
+                <span class="kpi-cmp" id="kpiBaseTilt">无抱闸失电：93.85° 翻倾</span>
+              </div>
+              <div class="mob-kpi-card">
+                <span class="kpi-lbl">双索协同拉力</span>
+                <strong class="kpi-val" id="kpiSimTension">9.2 kN</strong>
+                <span class="kpi-cmp" id="kpiSimSpeed">稳爬车速：0.36 m/s</span>
+              </div>
+              <div class="mob-kpi-card">
+                <span class="kpi-lbl">断索截停 / 稳态沉降</span>
+                <strong class="kpi-val kpi-ok" id="kpiSimArrest">4.9 mm</strong>
+                <span class="kpi-cmp" id="kpiSimCreep">锁后微沉降：0.44 mm</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 重载驻坡：断索过场 -->
+    <section id="sec-snap" class="kn-scene kn-dark" data-scene="snap" data-name="重载驻坡" style="--len:320">
+      <div class="kn-stage">
+        <canvas class="kn-cable" aria-hidden="true"></canvas>
+        <div class="kn-copy kn-mids" data-show="-1,0.22"><h2 class="kn-d2">如果主索断了？</h2></div>
+        <div class="kn-copy kn-mids" data-show="0.28,0.48">
+          <p class="kn-num kn-huge"><b data-count="35">35</b><small>ms</small></p>
+          <p class="kn-t">弹簧把棘爪压进齿槽，不需要电。</p>
+        </div>
+        <div class="kn-reveal">
+          <div class="kn-cam"><img id="knRatchetImg" src="./assets/keynote/macro.webp" alt="车底三爪三相双耳错齿止逆机构微距" /></div>
+          <div class="kn-copy kn-top" data-show="0.72,2">
+            <h2 class="kn-h">锁住之后，稳态沉降小于 0.5 mm。</h2>
+            <p class="kn-p">三爪三相 4.00 mm 错齿 + 35 mm 缓冲，1,500 次蒙特卡洛 0 翻车；18.0 kN 校核最小安全系数 5.84 倍。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7 三相错齿触控标尺 -->
+    <section id="sec-vernier" class="kn-flow" data-scene="vernier" data-name="三相错齿">
+      <div class="kn-wrap">
+        <h2 class="kn-h" data-rise>12 mm 的齿距，三爪三相错开。</h2>
+        <p class="kn-p" data-rise>三只 42CrMo 双耳强化棘爪依次错开 4.00 mm，配正向硬止挡与 35 mm 缓冲。<br />车停在哪里，离下一次咬合都不超过 4.00 mm。</p>
+        <svg id="knVernier" class="kn-vernier" viewBox="0 0 1200 250" role="img" aria-label="三爪三相错齿：手指左右拖动观察下一次咬合距离"></svg>
+        <div class="kn-vread" data-rise>
+          <span>手指左右拖动标尺，看下一次咬合有多近</span>
+          <strong>还差 <b id="knVGap">0.0</b> mm</strong>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8 拆解：420 kg 八大总成 -->
+    <section id="sec-explode" class="kn-scene kn-studio" data-scene="explode" data-name="整车拆解" style="--len:250">
+      <div class="kn-stage">
+        <div class="kn-ex" id="knExplode"></div>
+        <div class="kn-copy kn-top">
+          <h2 class="kn-num"><b id="knMass">420</b><small>kg</small></h2>
+          <p class="kn-t">拆开看，重量都在哪。</p>
+          <p class="kn-p">47 项车载实体，不含独立 Q690D T 槽地轨。1,128 对静态与 13 组姿态逐一核查，零干涉。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9 窄行外廓包络 -->
+    <section id="sec-size" class="kn-flow kn-size" data-scene="size" data-name="窄行外廓">
+      <div class="kn-wrap kn-two">
+        <div>
+          <h2 class="kn-h" data-rise>果园窄行，<br />开得进去。</h2>
+          <p class="kn-p" data-rise>企业确认宽不超过 1.60 m、长不超过 2.50 m。<br />整车宽 1.31 m、长 1.82 m，宽度余 290 mm，长度余 681 mm。</p>
+        </div>
+        <svg class="kn-plan" viewBox="0 0 2960 2080" role="img" aria-label="俯视外廓：整车 1.31 乘 1.82 米，位于 1.60 乘 2.50 米的限制框内">
+          <rect class="pl-lim" x="330" y="230" width="2500" height="1600" rx="14" pathLength="1" />
+          <image href="./assets/keynote/top_cut.webp" x="665" y="367" width="1830" height="1326" preserveAspectRatio="none" />
+          <g class="pl-dim"><path d="M670 1762H1440M1720 1762H2490M670 1734V1790M2490 1734V1790" /><path d="M548 375V895M548 1165V1685M520 375H576M520 1685H576" /></g>
+          <text x="1580" y="1783" text-anchor="middle">1.82 m</text>
+          <text x="570" y="1030" text-anchor="middle" transform="rotate(-90 570 1030)">1.31 m</text>
+          <text x="1580" y="180" text-anchor="middle" class="pl-mute">限长 2.50 m</text>
+          <text x="270" y="1030" text-anchor="middle" transform="rotate(-90 270 1030)" class="pl-mute">限宽 1.60 m</text>
+        </svg>
+      </div>
+    </section>
+
+    <!-- 10 双路 1080p 仿真视频影院 -->
+    <section id="mobVideoSection" class="kn-flow mob-video-section" data-scene="videos" data-name="仿真视频">
+      <div class="kn-wrap">
+        <p class="mob-kicker">手机 / iPad 行内原声流式播放 · 1080p 高清编码</p>
+        <h2 class="kn-h" data-rise>两段实景仿真动画，眼见为实。</h2>
+        <div class="mob-video-grid">
+          <article class="mob-media-card" data-rise>
+            <div class="mob-video-box">
+              <video id="mobVidClimb" controls playsinline webkit-playsinline preload="metadata" poster="./assets/keynote/iso.webp">
+                <source src="./assets/videos/sim_steep_slope_climbing_1080p.mp4" type="video/mp4" />
+              </video>
+            </div>
+            <div class="mob-media-body">
+              <h3>68° 双车攀爬与五重断索保护</h3>
+              <p>500 / 2000 Hz 纯力控无坐标冻结三维物理轨迹驱动：左侧坡巡智驭稳爬并于断索后 35 ms 五重机械保护落锁，右侧无索基线打滑后翻。</p>
+            </div>
+          </article>
+
+          <article class="mob-media-card" data-rise>
+            <div class="mob-video-box">
+              <video id="mobVidMech" controls playsinline webkit-playsinline preload="metadata" poster="./assets/keynote/xray.webp">
+                <source src="./assets/videos/cad_mechanism_studio_1080p.mp4" type="video/mp4" />
+              </video>
+            </div>
+            <div class="mob-media-body">
+              <h3>全机电 95.8% 透视与调平运动学</h3>
+              <p>展示 116 节履带闭环滚动、95.8% 外壳高透视 40 项车规机电与 24V 电磁抱闸、68° 偏心摇篮水平调平与 4.00 mm 三相错齿止逆。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11 五张 4K 工程展板放大画廊 -->
+    <section id="mobGallerySection" class="kn-flow mob-gallery-section" data-scene="gallery" data-name="工程展板">
+      <div class="kn-wrap">
+        <p class="mob-kicker">点按任意展板，全屏放大检视工业图纸与标尺细节</p>
+        <h2 class="kn-h" data-rise>五张 4K 工程展板。</h2>
+        <div class="mob-sheet-grid" id="mobSheetGrid">
+          <button type="button" class="mob-sheet-card" data-sheet-src="./assets/sheets/fig_cad_apple_hero.webp" data-sheet-title="整车三向工业摄影与核心技术参数">
+            <img src="./assets/sheets/fig_cad_apple_hero.webp" alt="整车工程展板" loading="lazy" />
+            <span>整车总成与参数</span>
+          </button>
+          <button type="button" class="mob-sheet-card" data-sheet-src="./assets/sheets/fig_electromech_layout.webp" data-sheet-title="40 项电驱、决策主机、24V 电磁抱闸与感知云台布置">
+            <img src="./assets/sheets/fig_electromech_layout.webp" alt="机电布置展板" loading="lazy" />
+            <span>40 项机电与抱闸</span>
+          </button>
+          <button type="button" class="mob-sheet-card" data-sheet-src="./assets/sheets/fig_ratchet_vernier_detail.webp" data-sheet-title="三爪三相 4.00 mm 错齿止逆 + 35 mm 缓冲 + Q690D T 槽轨（Sf_min=5.84 倍）">
+            <img src="./assets/sheets/fig_ratchet_vernier_detail.webp" alt="止逆机构展板" loading="lazy" />
+            <span>三相错齿与 T 槽轨</span>
+          </button>
+          <button type="button" class="mob-sheet-card" data-sheet-src="./assets/sheets/fig_cad_exploded_bom.webp" data-sheet-title="八大总成 420 kg 拆解与转动惯量张量表">
+            <img src="./assets/sheets/fig_cad_exploded_bom.webp" alt="拆解惯量展板" loading="lazy" />
+            <span>拆解与惯量张量</span>
+          </button>
+          <button type="button" class="mob-sheet-card" data-sheet-src="./assets/sheets/fig_cad_assembly_4view.webp" data-sheet-title="整车四视图与 1.60 × 2.50 m 企业外廓包络">
+            <img src="./assets/sheets/fig_cad_assembly_4view.webp" alt="四视图外廓展板" loading="lazy" />
+            <span>四视图与外廓</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12 决赛 100 分（材料 50 + 现场 50）采分点全对位速览 -->
+    <section id="mobRubricSection" class="kn-flow mob-rubric-section" data-scene="rubric" data-name="100分对位">
+      <div class="kn-wrap">
+        <div class="mob-sec-head">
+          <div>
+            <p class="mob-kicker">WJ-2026-03 官方决赛评分标准 · 11 大项 / 23 个细分采分点全对位</p>
+            <h2 class="kn-h" data-rise>材料 50 分 + 现场 50 分，逐项可核查。</h2>
+          </div>
+          <span class="mob-badge mob-badge-go">23/23 全对位 · v4.2.0</span>
+        </div>
+        <div class="mob-rubric-grid" data-rise>
+          <article class="mob-rubric-card">
+            <div class="mob-rc-head">
+              <strong>材料评审 · 50 分（12 项细分采分点）</strong>
+              <span class="mob-rc-pts">50 分</span>
+            </div>
+            <ul class="mob-rc-list">
+              <li><b>方案契合度(15分)·需求落实 (5+3=8分)：</b>目标/接口/适用范围一致（1.819×1.310 m 企业包络、重量无硬限），100% 复用原 352 kg 底盘、3 天无损旁挂与 3 分钟水冲排泥运维有依据。</li>
+              <li><b>方案契合度(15分)·交付完整 (4+3=7分)：</b>&lt;50 MB 单体离线总包源文件与包根 requirements.txt 齐全零缓存，v4.2.0 参数溯源表与操作方法全可查。</li>
+              <li><b>技术可行性(18分)·设计依据 (5+4=9分)：</b>四大件 C3D27 Hex27 收敛 FEM 最小安全系数 5.84 倍（≤0.43% 收敛）、48 实体零干涉与 1.84 kW 热稳计算齐全，交付件与接口工况完全一致。</li>
+              <li><b>技术可行性(18分)·安全与验证 (4+5=9分)：</b>五段互斥工作域（≥50° 强制 Q690D T 槽轨、68°–70° 缓冲）与五重失电保护明确，54 格 + 1,500 次 MC（0 翻车）+ 72 异质土 + 4 过脊结果完整。</li>
+              <li><b>创新性(17分)·改进与基线 (4+4=8分)：</b>明确无索基线湿坡刨坑/后翻（20/54）与定比 PID 高滑转（6.52%）不足，PI-EKF(120 ms) + NMPC-CBF + 4.00 mm 三相错齿原理与适用范围清楚。</li>
+              <li><b>创新性(17分)·对照试验 (4+5=9分)：</b>双层同底盘/同双索硬件配对变量受控合理；SciPy 实算 54 格 McNemar p=1.164e-10、同硬件降滑 84.2%（Wilcoxon p=3.809e-09）、1,500 次 MC p&lt;1e-300 可核查。</li>
+            </ul>
+          </article>
+          <article class="mob-rubric-card">
+            <div class="mob-rc-head">
+              <strong>现场验证 · 50 分（11 项细分采分点）</strong>
+              <span class="mob-rc-pts">50 分</span>
+            </div>
+            <ul class="mob-rc-list">
+              <li><b>成果核对 (10+5=15分)：</b>现场核验 v4.2.0、48 实体 BOM/惯量、40 项机电抱闸、5.84 倍 FEM 与 72° 拒止证明。</li>
+              <li><b>主功能核验 (4+6=10分)：</b>15°/38°/50°/68° × 500 kg 纯力控三维实算可导出 JSON，五项硬判据全达标。</li>
+              <li><b>异常处置 (5+5=10分)：</b>20 ms 断索 / 120 ms 湿泥 / 60 ms 心跳识别 + 五重开关实测对照（无抱闸翻倾 93.9° vs 启用 0.68°）。</li>
+              <li><b>改进效果与代价 (4+4+2=10分)：</b>双车同坡实景 + 同双索硬件消融 + Wilcoxon/McNemar 统计可查 + 诚实披露质量/限速/禁区代价。</li>
+              <li><b>抽查复现 (3+2=5分)：</b>评委任意条件 &lt;3 s 三维重算、5 随机种子容差复现与超限零裁剪数据解释。</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 13 规格与联合出品落款 (严禁个人姓名) -->
+    <section id="sec-end" class="kn-flow kn-last" data-scene="end" data-name="整车规格">
+      <div class="kn-end">
+        <h2 class="kn-h" data-rise>把陡坡难题，变成日常通行。</h2>
+        <div class="kn-act" data-rise>
+          <a class="kn-btn kn-btn-main" href="#mobSimSection">回到 68° 仿真台</a>
+          <a class="kn-btn" href="#sec-hero">回到顶部</a>
+        </div>
+        <img src="./assets/keynote/iso.webp" alt="坡巡智驭总装轴测" />
+      </div>
+      <div class="kn-wrap">
+        <dl class="kn-spec">
+          <div><dt>外廓尺寸</dt><dd>1.819 × 1.310 × 0.718 m（全行程高 0.879 m）</dd></div>
+          <div><dt>整备质量</dt><dd>420.0 kg（47 车载实体 / 1,128 对静态零干涉）</dd></div>
+          <div><dt>设计载荷</dt><dd>500 kg（66.61 L 深筐 / +180 mm 围框 112.72 L）</dd></div>
+          <div><dt>满载爬坡</dt><dd>68° 稳爬，72° 拒止（54/54 vs 无索基线 20/54）</dd></div>
+          <div><dt>果筐调平</dt><dd>俯仰 −20° 至 +68° / 横滚 ±25°，集成 24V 失电电磁抱闸</dd></div>
+          <div><dt>电驱与热容</dt><dd>2 × 3.5 kW 永磁同步，28:1 减速，下坡控速 0.22 m/s (≤1.84 kW)</dd></div>
+          <div><dt>动力电池</dt><dd>72 V 60 Ah（4.32 kWh / 24.45 L）磷酸铁锂</dd></div>
+          <div><dt>止逆与有限元</dt><dd>12 kN 双筒绞盘 + 三相 4.00 mm 错齿 + 35 mm 缓冲，Sf_min = 5.84 倍</dd></div>
+          <div><dt>边缘决策</dt><dd>275 TOPS，IP67 无风扇散热（同硬件滑转 1.03% vs PID 6.52%）</dd></div>
+          <div><dt>环境感知</dt><dd>双目深度 + 8–14 μm 热红外 + 四角 77 GHz 毫米波（1,500 MC 0 翻车）</dd></div>
+        </dl>
+        <footer class="mob-footer">
+          <img src="./assets/uestc_logo.png" alt="电子科技大学" />
+          <div>
+            <strong>电子科技大学 × 四川犍小茉科技有限公司</strong>
+            <span>坡巡智驭 · 面向 70° 陡坡重载果园的索履耦合智能感知与自适应控制方案</span>
+          </div>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- 展板全屏放大 Lightbox -->
+  <div id="mobLightbox" class="mob-lightbox" role="dialog" aria-modal="true" aria-labelledby="lbTitle" hidden>
+    <div class="mob-lb-bar">
+      <strong id="lbTitle">工程展板</strong>
+      <div class="mob-lb-btns">
+        <button id="lbZoomBtn" type="button" class="mob-lb-btn">放大 2×</button>
+        <button id="lbCloseBtn" type="button" class="mob-lb-btn mob-lb-close">关闭</button>
+      </div>
+    </div>
+    <div id="lbStage" class="mob-lb-stage">
+      <img id="lbImg" src="" alt="放大后的 4K 工程展板" />
+    </div>
+  </div>
+
+  <script defer src="./mobile_keynote.js"></script>
+</body>
+</html>
